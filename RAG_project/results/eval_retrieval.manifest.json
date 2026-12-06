@@ -1,0 +1,31 @@
+{
+  "pdf_sha256": "ba0ca9b17afb76b423b598ba6656f95452ebb5d8c87ddb27f7f7a0a3fb7ade5a",
+  "data_sha256": "12e99472c1490221015ae2be6f3f84cfada48bb8cf088a3de2da9931ad50f372",
+  "python": "3.14.8",
+  "versions": {
+    "ragas": "0.4.3",
+    "streamlit": "1.66.0",
+    "langchain-chroma": "1.1.0",
+    "sentence-transformers": "6.1.0",
+    "pymupdf": "2.0"
+  },
+  "settings": {
+    "index_version": "pdf-math-v3",
+    "chunk_size": 800,
+    "chunk_overlap": 120,
+    "page_boundary_min": 800,
+    "vector_k": 10,
+    "bm25_k": 6,
+    "retrieval_weights": [
+      0.3,
+      0.7
+    ],
+    "final_top_n": 3,
+    "proof_top_n": 4,
+    "embedding_model": "text-embedding-v3",
+    "answer_model": "deepseek-flash",
+    "mode": "retrieval",
+    "case_count": 8
+  },
+  "dataset": "eval_data.json"
+}

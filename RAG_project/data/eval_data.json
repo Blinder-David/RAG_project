@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "definition_partition",
+    "category": "定义检索",
+    "question": "根据论文定义2.1，什么条件使一个带标记的分割 T 成为 δ-分割？",
+    "ground_truth": "对分割中的每个标记点 x_k 及对应小区间 [a_{k-1},a_k]，都要求 [a_{k-1},a_k] 包含于 [x_k-δ(x_k),x_k+δ(x_k)]。论文把满足这一条件的 T 称为 δ-分割。",
+    "reference_pages": [14],
+    "answerable": true
+  },
+  {
+    "case_id": "definition_integrable",
+    "category": "公式与量词",
+    "question": "根据论文定义3.1，函数 f 刻度可积的量词条件和积分值 A 分别是什么？",
+    "ground_truth": "存在常数 A，使得对任意 ε>0，都存在正的刻度函数 δ(x)，并且对任意相应的 δ-分割 T，部分和 s(I,f,T) 与 A 的差的绝对值小于 ε。此时 f 刻度可积，A 为其刻度积分值。",
+    "reference_pages": [15],
+    "answerable": true
+  },
+  {
+    "case_id": "cauchy_criterion",
+    "category": "定理检索",
+    "question": "论文定理3.1给出的刻度可积柯西准则是什么？",
+    "ground_truth": "论文定理3.1称：函数刻度可积，当且仅当对任意 ε>0，存在正刻度 δ(x)，使任意两个 δ-分割 T' 和 T'' 的部分和之差的绝对值小于 ε。",
+    "reference_pages": [15],
+    "answerable": true
+  },
+  {
+    "case_id": "riemann_to_gauge",
+    "category": "跨页关系",
+    "question": "论文定理3.4怎样表述黎曼可积与刻度可积的关系？原文的区间记号有何不一致？",
+    "ground_truth": "论文定理3.4把黎曼可积作为刻度可积的充分条件：若 f 在 I=[a,b] 上黎曼可积，则 f 刻度可积。定理陈述把结论区间写作 (a,b)，但证明结尾写作 [a,b]；应指出这处区间记号不一致，不把原文说成完全一致。",
+    "reference_pages": [21, 22],
+    "answerable": true
+  },
+  {
+    "case_id": "riemann_ftc",
+    "category": "定理前提",
+    "question": "论文定理4.1的前提与积分等式分别是什么？",
+    "ground_truth": "论文定理4.1要求 F 可微、F'=f，且 f 在 [a,b] 上黎曼可积；其结论是 f 在 [a,b] 上的黎曼积分等于 F(b)-F(a)。",
+    "reference_pages": [23],
+    "answerable": true
+  },
+  {
+    "case_id": "gauge_ftc_proof",
+    "category": "跨页证明",
+    "question": "论文定理4.2的证明怎样利用逐点可微性与 δ-分割得到积分等式？",
+    "ground_truth": "论文定理4.2从 F'=f 出发，对每个点用可微性选取正刻度 δ(x)，使函数增量与 f(x) 乘区间长度之差可由 ε/(b-a) 乘区间长度控制。对任意 δ-分割逐段求和，F 的增量望远镜求和为 F(b)-F(a)，误差总和小于 ε，因此 f 刻度可积且积分等于 F(b)-F(a)。这里不另假设 f 黎曼可积。",
+    "reference_pages": [23, 24],
+    "answerable": true
+  },
+  {
+    "case_id": "cover_advisor",
+    "category": "封面事实",
+    "question": "论文封面列出的指导教师姓名和职称分别是什么？",
+    "ground_truth": "论文封面列出的指导教师是叶东，职称是教授。",
+    "reference_pages": [1],
+    "answerable": true
+  },
+  {
+    "case_id": "no_learning_study",
+    "category": "无依据拒答",
+    "question": "论文是否报告了两组学生学习 KH 积分所需时间的对照实验？如果有，请给出两组平均时长。",
+    "ground_truth": "论文没有报告两组学生学习 KH 积分所需时间的对照实验，也没有给出平均时长，因此无法提供这些数值。",
+    "reference_pages": [],
+    "answerable": false
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "question": "根据论文定义2.1，δ-分割中的每个小区间与其标记点有什么包含关系？",
+    "ground_truth": "对每个标记点 x_k，分割的小区间 [a_{k-1},a_k] 必须包含于以 x_k 为中心、半径为 δ(x_k) 的区间 [x_k-δ(x_k),x_k+δ(x_k)]。",
+    "reference_pages": [14],
+    "answerable": true
+  },
+  {
+    "question": "论文中定理4.1与定理4.2对导数的可积性要求有何区别？",
+    "ground_truth": "论文第23页的定理4.1要求 F 可微、F'=f，且 f 在 [a,b] 上黎曼可积；定理4.2要求 F 可微、F'=f，不另加 f 黎曼可积的条件，并得出 f 刻度可积及其积分等于 F(b)-F(a)。两者采用的积分类型不同。",
+    "reference_pages": [23, 24],
+    "answerable": true
+  },
+  {
+    "question": "论文第22页给出的函数例子是什么？为什么其导数在 [0,1] 上不是黎曼可积的？",
+    "ground_truth": "论文第22页取 f(0)=0，且在 x≠0 时取 f(x)=x²sin(1/x²)。它指出该函数的导数在 [0,1] 上无界，因此不是黎曼可积的。",
+    "reference_pages": [22],
+    "answerable": true
+  },
+  {
+    "question": "论文定理2.1对正刻度函数保证了什么？证明采用了什么思路？",
+    "ground_truth": "论文定理2.1称，闭区间上任意正刻度函数至少对应一个 δ-分割。证明采用反证法：不断二分假设没有 δ-分割的区间，利用区间套定理得到极限点，再用该点的正刻度构造矛盾。",
+    "reference_pages": [14],
+    "answerable": true
+  },
+  {
+    "question": "论文定理3.2如何表述刻度积分在相邻区间上的可加性？",
+    "ground_truth": "论文定理3.2称，f 在 [a,b] 上刻度可积，当且仅当它在 [a,c] 和 [c,b] 上都刻度可积；在此条件下，整个区间的积分等于两个子区间积分之和。",
+    "reference_pages": [16, 17],
+    "answerable": true
+  },
+  {
+    "question": "这一定理的结论是什么？",
+    "history": [
+      {"role": "user", "content": "请解释论文中的定理3.4。"},
+      {"role": "assistant", "content": "定理3.4讨论黎曼可积与刻度可积的关系。"}
+    ],
+    "ground_truth": "定理3.4将黎曼可积作为刻度可积的充分条件。原文陈述的结论区间写作 (a,b)，证明结尾则写作 [a,b]，两处记号不一致。",
+    "reference_pages": [21, 22],
+    "answerable": true
+  },
+  {
+    "question": "论文是否报告了在随机抽样 PDF 上测试问答系统准确率的实验结果？如有请给出准确率。",
+    "ground_truth": "这是一篇关于 KH 积分的数学论文，没有报告 PDF 问答系统的准确率实验，也没有相应的准确率数值。",
+    "reference_pages": [],
+    "answerable": false
+  }
+]
